@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogue | Godfred's Provisions, Kumasi</title>
+<meta name="description" content="Browse products at Godfred's Provisions and send your order on WhatsApp.">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header>
+  <h1>Catalogue</h1>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="catalogue.html" aria-current="page">Catalogue</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="main">
+  <section>
+    <h2>Our products</h2>
+    <p>Prices are in Ghana cedis and may change. Add items to your cart, then send your order on WhatsApp. Godfred will confirm the price and delivery.</p>
+    <div class="card-grid">
+      <article class="card product" data-name="Rice (5 kg bag)" data-price="85">
+        <h3>Rice (5 kg bag)</h3>
+        <p class="price">GH₵ 85</p>
+        <button type="button" class="button add-btn">Add to cart</button>
+      </article>
+      <article class="card product" data-name="Cooking oil (1 litre)" data-price="45">
+        <h3>Cooking oil (1 litre)</h3>
+        <p class="price">GH₵ 45</p>
+        <button type="button" class="button add-btn">Add to cart</button>
+      </article>
+      <article class="card product" data-name="Tomato paste (tin)" data-price="12">
+        <h3>Tomato paste (tin)</h3>
+        <p class="price">GH₵ 12</p>
+        <button type="button" class="button add-btn">Add to cart</button>
+      </article>
+    </div>
+  </section>
+
+  <section id="cart" aria-live="polite">
+    <h2>Your cart</h2>
+    <p id="cart-empty">Your cart is empty.</p>
+    <ul id="cart-items"></ul>
+    <p id="cart-total"></p>
+    <a id="order-link" class="button" href="#" hidden>Send order on WhatsApp</a>
+    <button type="button" id="clear-btn" class="button button-light" hidden>Clear cart</button>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; 2026 Godfred's Provisions, Kumasi. Built by Group 9.</p>
+</footer>
+
+<script src="js/cart.js"></script>
+</body>
+</html>
